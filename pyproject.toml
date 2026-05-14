@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["services/auth/app", "services/submission/app", "services/classification/app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
